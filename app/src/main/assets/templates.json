@@ -1,0 +1,42 @@
+[
+  {
+    "id": "selfie_basic",
+    "name": "自拍",
+    "description": "单人近景自拍，主体居中，脸部稳定进入取景框。",
+    "subjectCount": 1,
+    "scoreThreshold": 0.82,
+    "frameStyle": "white",
+    "defaultLensFacing": "front",
+    "guidanceText": "请将脸放进白框中"
+  },
+  {
+    "id": "portrait_half",
+    "name": "半身",
+    "description": "单人半身构图，优先保持头顶和肩线稳定。",
+    "subjectCount": 1,
+    "scoreThreshold": 0.8,
+    "frameStyle": "white",
+    "defaultLensFacing": "front",
+    "guidanceText": "肩线保持水平，稍微后退"
+  },
+  {
+    "id": "portrait_full",
+    "name": "全身",
+    "description": "单人全身构图，优先保证脚部和头顶完整可见。",
+    "subjectCount": 1,
+    "scoreThreshold": 0.78,
+    "frameStyle": "black",
+    "defaultLensFacing": "back",
+    "guidanceText": "后退到黑框完整包住身体"
+  },
+  {
+    "id": "pair_basic",
+    "name": "双人",
+    "description": "双人同框，优先保持左右均衡和中心稳定。",
+    "subjectCount": 2,
+    "scoreThreshold": 0.8,
+    "frameStyle": "black",
+    "defaultLensFacing": "back",
+    "guidanceText": "两人都进入黑框，并尽量左右平衡"
+  }
+]
